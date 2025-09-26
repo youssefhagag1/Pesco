@@ -1,0 +1,41 @@
+.slider {
+  padding-top: var(--main-space);
+  padding-bottom: var(--main-space);
+  overflow: hidden;
+}
+
+.track {
+  background-color: var(--primary-dark-color);
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite; 
+  gap: 40px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  height: 90px;
+  font-size: 32px;
+  gap: 40px;
+}
+
+.item span {
+  color: white;
+  text-transform: uppercase;
+  font-family: var(--heading-font);
+  font-weight: bold;
+}
+
+.item svg {
+  color: var(--primary-color);
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%); 
+  }
+}

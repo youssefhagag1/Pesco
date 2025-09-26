@@ -1,0 +1,113 @@
+.products{
+    margin-bottom: var(--main-space);
+}
+.slug{
+    text-transform: capitalize;
+    position: relative;
+    height: 55px;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+    width: fit-content;
+}
+.slug::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60%;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+.sidebar{
+    height: calc(100vh - 153px);
+    position: sticky;
+    top: 170px;
+    margin-top: 95px !important;
+}
+.brands{
+    background-color: #fff;
+}
+.brands div{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 8px;
+}
+.brands div label{
+    color: var(--text-color);
+}
+.price , .rate , .brands{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    border: 1px solid var(--light-gray);
+}
+@media(max-width : 1199px){
+.price , .rate , .brands{
+margin-bottom: 20px;
+}
+}
+.price h5, .rate h5 , .brands h5{
+    color: var(--primary-dark-color);
+    text-transform: capitalize;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px currentColor dashed;
+}
+.empty {
+    height: calc(100vh - 153px - var(--main-space));
+}
+@media(max-width : 991px){
+    .empty{
+            height: calc(100vh - 74px - var(--main-space));
+
+    }
+}
+.empty span{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: var(--primary-dark-color);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.offcanvas button{
+    position: fixed;
+    top: 50%;
+    border: 2px solid #fff;
+    border-left: 0;
+    color: white;
+    padding: 8px 8px 8px 4px;
+    font-size: 24px;
+    border-radius: 0 10px 10px 0;
+    background-color: var(--primary-dark-color);
+}
+.offcanvasBody{
+    border-right: 5px solid var(--light-gray) !important;
+    top: 74px !important;
+    height: calc(100vh - 50px) !important;
+}
+@media(max-width : 540px){
+    .offcanvasBody{
+        width: 75% !important;
+    }
+}
+.offcanvasBody h3{
+    margin-left: 5px;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    position: relative;
+    width: fit-content;
+}
+.offcanvasBody h3::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 70%;
+    background-color: var(--primary-dark-color);
+}

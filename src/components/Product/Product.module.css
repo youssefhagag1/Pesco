@@ -1,0 +1,97 @@
+.product{
+    position: relative;
+    overflow: hidden;
+}
+.product:before {
+    content: attr(data-sale) " off";
+    position: absolute;
+    left: 0;
+    top: 30px;
+    background-color: var(--primary-dark-color);
+    border-radius: 0 20px 20px 0;
+    width: 90px;
+    height: 30px;
+    color: #fff;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+.product img{
+    border-radius: 15px;
+    width: 100%;
+}
+.product > div {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+    transition: var(--main-trans);
+    transform: translateX(200%);
+}
+.product:hover > div{
+    transform: translateX(0);
+}
+.product > div button , .product > div a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-dark-color);
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    background-color: #fff;
+}
+.halfCircleBtn {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  width: 200px;      
+  height: 100px;      
+  border: none;
+  border-top-left-radius: 200px;
+  border-top-right-radius: 200px;
+padding-top: 20px;
+  background-color: var(--primary-dark-color);
+  color: #fff;
+  cursor: pointer;
+  transition:var(--main-trans);
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50% , 100%);
+  border: 2px solid #fff;
+  border-bottom:none ;
+}
+.product:hover .halfCircleBtn{
+    transform: translate(-50% , 0);
+}
+.halfCircleBtn svg {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+
+.product > button p{
+    font-family: var(--heading-font);
+}
+
+.productInfo{
+    margin-top: 10px;
+}
+.productInfo h6{
+    transition: var(--main-trans);
+    color: var(--primary-dark-color);
+}
+.productInfo h6:hover{
+color: var(--primary-color);
+}
+.price{
+    color: var(--text-color);
+}

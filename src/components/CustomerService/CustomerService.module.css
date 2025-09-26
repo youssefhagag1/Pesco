@@ -1,0 +1,9 @@
+.info span:first-child{
+    font-size: 18px;
+}
+.info span:last-child{
+    font-size: 20px;
+}
+.headset{
+    width: auto !important;
+}

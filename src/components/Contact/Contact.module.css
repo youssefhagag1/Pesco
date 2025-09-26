@@ -1,0 +1,29 @@
+.form{
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: var(--main-space);
+
+}
+.form input , .form textarea{
+border: 1px solid var(--light-gray);
+background-color: transparent;
+}
+.form input:focus , .form textarea:focus{
+    outline: none;
+}
+.form input::placeholder , .form textarea::placeholder{
+    transition: var(--main-trans);
+
+}
+.form input:focus::placeholder , .form textarea:focus::placeholder{
+    opacity: 0;
+}
+.form button{
+    background-color: var(--primary-dark-color);
+    color: #fff;
+    border: none;
+    transition: var(--main-trans);
+}
+.form button:hover{
+    background-color: var(--primary-color);
+}

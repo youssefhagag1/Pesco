@@ -1,0 +1,40 @@
+.form input , .form textarea{
+border: 1px solid var(--light-gray);
+}
+.form input:focus , .form textarea:focus{
+    outline: none;
+}
+.form input::placeholder , .form textarea::placeholder{
+    transition: var(--main-trans);
+
+}
+.form input:focus::placeholder , .form textarea:focus::placeholder{
+    opacity: 0;
+}
+.payment input[type="radio"] {
+  appearance: none; 
+  width: 15px;
+  height: 15px;
+  border: 2px solid #aaa;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.payment input[type="radio"]:checked {
+  background-color: red;
+  border-color: red;
+}
+
+.payment label{
+    font-weight: 600;
+}
+
+.order{
+    background-color: var(--primary-dark-color);
+    color: #fff;
+    border: none;
+    transition: var(--main-trans);
+}
+.order:hover{
+    background-color: var(--primary-color);
+}

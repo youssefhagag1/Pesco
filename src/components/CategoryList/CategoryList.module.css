@@ -1,0 +1,25 @@
+
+.categories ul {
+    padding: 0;
+}
+.categories li a{
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    padding:8px 15px;
+    margin: 15px 0;
+    cursor: pointer;
+}
+.categories li img {
+    width: 40px;
+    margin-right:15px ;
+}
+.categories li span{
+    color: var(--primary-dark-color);
+    font-weight: bold;
+    transition: var(--main-trans);
+}
+.categories li span:hover{
+    color: var(--primary-color);
+}

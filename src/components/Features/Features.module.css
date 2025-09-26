@@ -1,0 +1,64 @@
+.features{
+    margin-top: var(--main-space);
+    margin-bottom: var(--main-space);
+    padding: 50px 30px   !important;
+    background-color: #fff;
+    border:1px dashed;
+    border-radius:20px ;
+    transition: var(--main-trans);
+    transform: translateY(100%);
+    opacity: 0;
+}
+.features.getFromBootom{
+    transform: translateY(0);
+    opacity: 1;
+}
+.features .feature{
+    display: flex;
+    gap: 15px;
+    position: relative;
+}
+@media(min-width :1400px) {
+    .features .feature:not(:last-child)::after{
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 100%;
+    right: 10px;
+    background-image: url(../../assets/images/pip.png);
+    background-repeat: no-repeat;
+}
+}
+@media(max-width : 767px){
+    .features .feature{
+        justify-content: center;
+
+    }
+}
+.features .feature .icon{
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    border: 1px solid currentColor;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius:50% ;
+    color: var(--primary-dark-color);
+}
+.features .feature .icon svg{
+    font-size: 24px;
+}
+
+.features .feature p{
+    font-size: 14px;
+    color: var(--text-color);
+    padding: 0;
+    margin: 0;
+   max-width: 210px;
+}
+.features .feature h5{
+    white-space: nowrap;
+    font-size: 18px;
+    color: var(--primary-dark-color);
+}

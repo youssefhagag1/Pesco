@@ -1,0 +1,7 @@
+.swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+.slide {
+  width: fit-content !important;
+}

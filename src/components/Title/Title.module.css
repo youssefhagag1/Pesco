@@ -1,0 +1,19 @@
+.moveLeft,
+.getFromLeft {
+  transition: var(--main-trans);
+}
+
+.moveLeft {
+  transform: translateX(-100%);
+}
+
+.getFromLeft {
+  transform: translateX(0);
+}
+
+.title{
+    font-size: 18px;
+    color: var(--primary-color);
+    margin-left: 15px;
+    margin-right: 15px;
+}

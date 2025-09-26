@@ -1,0 +1,57 @@
+.workProcess{
+padding-bottom: var(--main-space);
+}
+
+
+.proceses > div {
+    position: relative;
+    counter-increment: step; 
+}
+
+.proceses > div::after {
+    content: "0" counter(step);
+    position: absolute;
+    top: 2px;
+    right: 30px;
+    background-color: var( --secondary-light-color); 
+    color: var(--primary-dark-color);
+    width: 40px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius:0 0 20px 20px;
+    font-weight: bold;
+}
+
+.process{
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid #fff;
+    transition: 0.9s ;
+}
+.process:hover{
+    border-color: var(--primary-dark-color);
+}
+.process svg{
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.process svg , .process h5{
+    color: var(--primary-dark-color);
+}
+.process p {
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+.getFromRight, .moveRight {
+    transition: var(--main-trans);
+}
+.moveRight{
+    transform: translateX(200%);
+}
+.getFromRight{
+    transform: translateX(0);
+}

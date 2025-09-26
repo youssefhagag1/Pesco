@@ -1,0 +1,91 @@
+.shop{
+    padding-bottom: var(--main-space);
+}
+.pagination{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-bottom: var(--main-space);
+}
+.pagination button{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--primary-dark-color);
+    border: 1px solid currentColor;
+    transition: all var(--main-trans);
+}
+.pagination button:hover ,.pagination button.active {
+    border: 1px solid #fff;
+    color: #fff;
+    background-color: var(--primary-dark-color);
+}
+@media(min-width : 1200px){
+    .filter{
+        position: sticky;
+        top: 170px;
+        height: 100vh;
+    }
+
+}
+.filter form , .sale {
+    background-color: #fff;
+    border-radius: 20px;
+
+}
+.filter form{
+    padding: 20px 30px;
+
+h4{
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed var(--primary-dark-color);
+}
+div{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    label{
+        color: var(--text-color);
+    }
+}
+}
+
+.filter form input:checked{
+background-color: var(--primary-dark-color) !important;
+box-shadow: none !important;
+outline: none !important;
+border: none !important;
+}
+.sale{
+    margin-top: 15px;
+    position: relative;
+    background-image: url(../../assets/images/saleBg.png);
+    
+    padding: 30px;
+   img{
+    position: absolute;
+    bottom: 0;
+    right: 30px;
+    width: 90px;
+   }
+}
+.sale h5{
+    background-color: var(--secondary-light-color);
+    width: fit-content;
+    padding: 4px;
+    text-transform: capitalize;
+}
+.sale div div{
+font-family: var(--heading-font);
+margin-top: 30px;
+margin-bottom: 30px;
+span{
+    font-size: 36px;
+}
+p{
+    font-size: 18px;
+}
+}
+

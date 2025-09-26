@@ -1,0 +1,27 @@
+.stars{
+    display: flex;
+    gap: 4px;
+}
+.star {
+  position: relative;
+  display: inline-block;
+  color: lightgray; /* empty star color */
+  font-size: 12px;
+
+}
+
+
+.star::before {
+  content: '\f005';
+  font-family: "Font Awesome 5 Free"; 
+  font-weight: 900; 
+  position: absolute;
+  left: 1px;
+  top: -1px;
+  overflow: hidden;
+  width: var(--fill, 0%);
+  height: 100%;
+  color: var(--primary-color);
+}
+
+

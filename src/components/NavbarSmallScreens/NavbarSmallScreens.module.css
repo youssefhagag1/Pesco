@@ -1,0 +1,133 @@
+.navbar{
+    background-color: var(--secondary-light-color);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.right svg{
+background-color: #fff;
+padding: 8px;
+border-radius: 3px;
+width: 20px;
+height: 20px;
+cursor: pointer;
+}
+.burger{
+width: 35px;
+height: 35px;
+border-radius: 3px;
+padding: 8px 4px;
+border-radius: 3px;
+background-color: transparent;
+}
+.burger span {
+border-top: 1px solid;
+display: block;
+width: 100%;
+height: 4px;
+padding-top: 3px;
+padding-bottom: 3px;
+}
+.offcanvas{
+    top: 153px !important;
+    width: 300px !important;
+    border-right: 6px solid var(--light-gray) !important;
+}
+@media(max-width : 991px){
+    .offcanvas{
+        top: 60px !important;
+    }
+}
+.offcanvas .body{
+    padding: 0px !important;
+}
+.searchBar{
+    position: relative;
+}
+.searchBar svg{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.offcanvas input{
+    border: 1px solid var(--light-gray);
+    text-transform: capitalize;
+}
+.offcanvas input:focus{
+    outline: none;
+}
+.offcanvas input::placeholder{
+    transition: var(--main-trans);
+}
+.offcanvas input:focus::placeholder {
+  opacity: 0;
+}
+
+.btns{
+    display: flex;
+    gap: 40px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.btns button{
+    padding: 12px 20px ;
+    font-weight: 700;
+    border-radius: 5px;
+    font-size:18px ;
+}
+.btns button:not(.active){
+    border: 1px solid var(--light-gray);
+    
+    background-color: transparent;
+}
+.links li:not(:last-child){
+border-bottom: 1px solid var(--primary-dark-color);
+padding-bottom: 5px;
+margin-bottom: 10px;
+}
+.links li a{
+    color: var(--primary-dark-color);
+    transition: all var(--main-trans);
+    font-weight: 600;
+}
+.links li:hover a{
+    color: var(--primary-color);
+    padding-left: 5px;
+}
+.btns button.active{
+    border: 0;
+    color: white;
+    background-color: var(--primary-color);
+}
+.info span:first-child{
+    font-size: 18px;
+}
+.info span:last-child{
+    font-size: 20px;
+}
+.headset{
+    width: auto !important;
+}
+.results{
+    height: 500px;
+}
+.results a{
+    color: var(--primary-dark-color);
+    text-align: start;
+    transition: var(--main-trans);
+}
+.results a:not(:last-child){
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+.results a:hover{
+    color: var(--primary-color);
+    padding-left: 10px;
+}

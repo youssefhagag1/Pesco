@@ -1,0 +1,281 @@
+.product{
+    margin-bottom: var(--main-space);
+}
+
+@media(max-width : 1199px){
+    .img img{
+    height: 615px;
+    width: 100%;
+    object-fit: cover;
+}
+}
+.img img , .slide img{
+    border-radius: 15px;
+}
+.slide{
+    position: relative;
+}
+.slide::after{
+    border-radius: 15px;
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+    width: 0;
+    height: 0;
+    transition: var(--main-trans);
+    background-color: rgba(0 , 0 , 0, 0.05);
+    pointer-events: none;
+}
+.slide:hover::after{
+    width: 100%;
+    height: 100%;
+
+}
+.slide img{
+cursor: pointer;
+}
+.flash {
+  animation: slideIn 0.4s ease-in-out;
+}
+
+@keyframes slideIn {
+  from{
+    opacity: 0.3;
+  }
+  to{
+    opacity: 1;
+  }
+}
+.info , .details{
+    border-bottom: 1px solid #E7E8EB;
+}
+.sale{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.sale p {
+   margin-bottom: 0;
+}
+.description{
+    color: var(--text-color);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.details{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.details > div{
+    margin-bottom: 20px;
+}
+.features h4{
+    margin-bottom: 15px;
+    color: var(--primary-dark-color);
+}
+.features span{
+    position: relative;
+    padding-left: 20px;
+    color: var(--text-color);
+}
+.features span::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--primary-dark-color);
+}
+
+.numProduct{
+background-color: #fff;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 10px;
+font-size: 24px;
+padding: 10px 20px;
+font-weight: 600;
+border: 2px solid var(--primary-dark-color);
+width: 150px;
+height: 50px;
+}
+.numProduct span:not(:nth-child(2)) {
+    cursor: pointer;
+}
+.add{
+    width: 150px;
+    padding: 10px 20px;
+    height: 50px;
+    border: none;
+    color: #fff;
+    background-color: var(--primary-dark-color);
+    transition: var(--main-trans);
+}
+.add:hover{
+    background-color: var(--primary-color);
+}
+.heart{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid var(--primary-dark-color);
+    background-color: #fff;
+    color: var(--primary-dark-color);
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.date{
+    font-size: 18px;
+}
+.shippingReturn div{
+    background-color: var(--secondary-light-color);
+    padding: 12px;
+    border-radius: 10px;
+    font-family: var(--heading-font);
+
+}
+.additionalInfo{
+    border: 2px solid var(--secondary-light-color);
+    border-radius: 20px;
+    h3{
+        color: var(--primary-dark-color);
+        margin-bottom: 20px;
+    }
+}
+.additionalInfo div div span {
+    font-weight: 500;
+    font-size:18px;
+}
+.additionalInfo div div span:first-child {
+    color: var(--primary-dark-color);
+}
+.additionalInfo div div span:last-child{
+    color: var(--text-color);
+}
+.reviwe{
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+.reviwe img{
+    width: 60px;
+    border: 4px solid #fff;
+    outline: 2px solid var(--secondary-light-color);
+    border-radius: 50%;
+    padding: 5px;
+    background-color: #E7E8EB;
+    margin-bottom: 8px;
+}
+.pipe , .date{
+    color: var(--text-color);
+    font-size: 12px;
+}
+.reviwe article{
+    margin-top: 20px;
+    color: var(--text-color);
+    text-transform: capitalize;
+}
+
+.rightArrow , .leftArrow{
+    width: 50px;
+    height: 50px;
+    color: var(--primary-dark-color);
+    border: 1.5px solid currentColor;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.rightArrow svg , .leftArrow svg{
+    transition: var(--main-trans) ;
+}
+.rightArrow:hover svg, .leftArrow:hover svg{
+    color: white;
+}
+.rightArrow::before , .leftArrow::after{
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: var(--primary-dark-color);
+    transition: var(--main-trans);
+}
+.rightArrow::before{
+    bottom: 0;
+    left: 0;
+}
+.leftArrow::after{
+    top: 0;
+    right: 0;
+}
+
+.rightArrow:hover::before , .leftArrow:hover::after{
+width: 100%;
+height: 100%;
+}
+.relatedProducts , .comment{
+    margin-top: var(--main-space);
+}
+.comment input , .comment textarea{
+border: 1px solid var(--light-gray);
+background-color: transparent;
+}
+@media(min-width : 768px){
+    .comment textarea ,  .comment textarea + div {
+        width: 50%;
+    }
+}
+.comment input:focus , .comment textarea:focus{
+    outline: none;
+}
+.comment input::placeholder , .comment textarea::placeholder{
+    transition: var(--main-trans);
+
+}
+.comment input:focus::placeholder , .comment textarea:focus::placeholder{
+    opacity: 0;
+}
+.comment textarea , .comment textarea + div{
+    height: 250px;
+}
+.comment textarea + div{
+    border: 1px solid var(--light-gray);
+    display: grid;
+    grid-template-columns: repeat(3 , 80px);
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 30px;
+    svg{
+        width: 100%;
+        font-size: 64px;
+        display: block;
+        cursor: pointer;
+    }
+}
+.comment button{
+    background-color: var(--primary-dark-color);
+    color: #fff;
+    border: none;
+    transition: var(--main-trans);
+}
+.comment button:hover{
+    background-color: var(--primary-color);
+}

@@ -1,0 +1,14 @@
+.product span{
+    color: var(--primary-dark-color);
+
+}
+.product:not(:last-child){
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+@media(max-width : 767px){
+.product span:nth-child(1){
+    font-size: 12px;
+    }
+}

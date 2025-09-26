@@ -1,0 +1,102 @@
+.products{
+    width: 95%;
+    margin-bottom: var(--main-space);
+}
+@media(max-width : 767px) {
+    .container{
+        overflow: auto;
+        width: 850px;
+    }
+    .products{
+        width: 850px;
+    }
+}
+.container::-webkit-scrollbar {
+  height: 15px; 
+}
+
+.container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.container::-webkit-scrollbar-thumb {
+    cursor: pointer;
+  background-color: var(--primary-dark-color) !important;
+}
+
+.products tr{
+    border-bottom: 2px solid var(--secondary-light-color);
+}
+.products tr th {
+font-size: 18px;
+}
+.products tr td , .products tr th{
+padding: 30px 0;
+font-family: var(--heading-font);
+}
+.products tr td img{
+    max-width: 100%;
+    width: 90px;
+}
+.info{
+    cursor: pointer;
+}
+
+.info span{
+    transition: var(--main-trans);
+}
+@media(max-width : 991px) and (min-width : 768px){
+    .info{
+        display: flex;
+        align-items: center;
+    }
+    .info span{
+        width: 200px;
+    }
+}
+.info span:hover{
+    color: var(--primary-color);
+}
+.products button{
+    background-color: var(--primary-dark-color);
+    transition: var(--main-trans);
+}
+.products button:hover{
+    background-color: var(--primary-color);
+}
+.remove{
+    width: 35px;
+    height: 35px;
+    border: 1px solid var(--primary-dark-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    float: right;
+    cursor: pointer;
+    transition: all var(--main-trans);
+    position: relative;
+    right: 20px;
+}
+.remove:hover{
+background-color: var(--primary-color);
+color: white;
+border-color: white;
+}
+
+.containue{
+    text-align: center;
+    margin-bottom: var(--main-space);
+    span{
+        font-family: var(--heading-font);
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+}
+.containue button{
+    background-color: var(--primary-dark-color);
+    transition: var(--main-trans);
+}
+.containue button:hover{
+    background-color: var(--primary-color);
+}

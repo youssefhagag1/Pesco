@@ -1,0 +1,92 @@
+.container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--main-space) 20px;
+}
+.container > div{
+    color: #fff;
+    background-color: var(--primary-dark-color);
+    width: 100%;
+    max-width: 380px;
+    border-radius: 10px;
+}
+.container > div > div:first-child{
+    border-radius: 10px 10px  0 0;
+}
+.container > div > div{
+    padding: 30px;
+}
+.container > div h3{
+    text-align: center;
+}
+.container .form{
+    margin-top: 40px;
+}
+
+.container .form input ,.container .form select{
+    background-color: transparent;
+    display: block;
+    border: none;
+    border-bottom: 1px solid #fff;
+    width: 100%;
+    height: 40px;
+    color: #fff;
+}
+.container .form input:not(:last-child) , .container .form select{
+        margin-bottom: 20px;
+}
+.container .form input:focus{
+    outline: none;
+}
+.container .form input::placeholder{
+    color: #fff;
+    text-transform: capitalize;
+    transition: var(--main-trans);
+
+}
+.container .form input:focus::placeholder{
+    opacity: 0;
+}
+.container .form select option{
+    color: var(--primary-dark-color);
+    cursor: pointer;
+}
+.container .form select{
+    outline: none;
+}
+
+.done {
+  background-color: white;
+  width: 100%;   
+  height: 190px;  
+  border-radius: 380px 380px 10px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.done button{
+    border-radius: 30px;
+    padding: 10px 30px;
+    margin-top: 30px;
+    width: 80%;
+    background-color: var(--primary-dark-color);
+    color: #fff;
+    border: none;
+    transition: var(--main-trans);
+}
+.done button:hover{
+    background-color: var(--primary-color);
+}
+.login {
+    text-align: center;
+    margin-top: 10px;
+}
+.login span{
+    color: var(--primary-dark-color);
+}
+.login a{
+    color: var(--primary-color);
+}

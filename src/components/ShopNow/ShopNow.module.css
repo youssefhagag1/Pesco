@@ -1,0 +1,15 @@
+.shop{
+    color: white;
+    background-color: var(--primary-dark-color);
+    padding: 0px 35px;
+    height: 50px;
+    border-radius: 35px;
+    transition: var(--main-trans);
+    display: flex;
+    width: fit-content;
+    justify-content: center;
+    align-items: center;
+    }
+    .shop:hover{
+        background-color: var(--primary-color);
+    }
